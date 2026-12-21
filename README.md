@@ -1,4 +1,4 @@
-<a href="https://riel-fas.me"><img src="eye.gif" width="100%" alt="A giant lime eye made of small rectangles looks around"></a>
+<a href="https://riel-fas.me"><img src="riel-fas-eye.gif" width="100%" alt="A giant lime eye made of small rectangles looks around"></a>
 
 I build backend services and the infrastructure that runs them. I'm a software engineering student at 1337 Med (42 Network).
 
