@@ -7,14 +7,14 @@ I build backend services and the infrastructure that runs them. I'm a software e
 
 ### Projects
 
-| | |
-| --- | --- |
-| [**Feraco.ma**](https://github.com/riel-fas/Feraco_ma) | Marketplace for used car parts, built by a team of four. I built the catalog and recommendations services and worked on the React frontend and infrastructure. |
-| [**SpanScout**](https://github.com/riel-fas/Span_scout) | Local search engine for Python repositories. It finds matching code and answers questions with sources. |
-| [**Cloud-1**](https://github.com/riel-fas/cloud_1) | Automated WordPress deployment on Azure with Bicep, Ansible and Docker Compose. |
-| [**Inception**](https://github.com/riel-fas/Inception) | Eight containers built from custom Dockerfiles on Alpine Linux. |
-| [**Minishell**](https://github.com/riel-fas/mini_shell) | A Bash-like shell in C. I wrote the execution engine. |
-| [**Ft_irc**](https://github.com/riel-fas/Ft_Irc) | A multi-client IRC server in C++98, running on a single `poll()` loop. |
+<table>
+<tr><td><a href="https://github.com/riel-fas/Feraco_ma"><b>Feraco.ma</b></a></td><td>Marketplace for used car parts, built by a team of four. I built the catalog and recommendations services and worked on the React frontend and infrastructure.</td></tr>
+<tr><td><a href="https://github.com/riel-fas/Span_scout"><b>SpanScout</b></a></td><td>Local search engine for Python repositories. It finds matching code and answers questions with sources.</td></tr>
+<tr><td><a href="https://github.com/riel-fas/cloud_1"><b>Cloud-1</b></a></td><td>Automated WordPress deployment on Azure with Bicep, Ansible and Docker Compose.</td></tr>
+<tr><td><a href="https://github.com/riel-fas/Inception"><b>Inception</b></a></td><td>Eight containers built from custom Dockerfiles on Alpine Linux.</td></tr>
+<tr><td><a href="https://github.com/riel-fas/mini_shell"><b>Minishell</b></a></td><td>A Bash-like shell in C. I wrote the execution engine.</td></tr>
+<tr><td><a href="https://github.com/riel-fas/Ft_Irc"><b>Ft_irc</b></a></td><td>A multi-client IRC server in C++98, running on a single <code>poll()</code> loop.</td></tr>
+</table>
 
 ### Tools I use
 
