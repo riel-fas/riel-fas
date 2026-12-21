@@ -1,10 +1,9 @@
 <a href="https://riel-fas.me"><img src="eye.gif" width="100%" alt="A giant lime eye made of small rectangles looks around above the name Riad El Fassi"></a>
 
-I build backend services and the infrastructure that runs them. I'm a software engineering student at 1337 Med (42 Network) in Morocco.
+I build backend services and the infrastructure that runs them. I'm a software engineering student at 1337 Med (42 Network).
 
-**I'm looking for a 4–6 month PFE internship in backend or DevOps, starting January 2027.**
 
-[Portfolio](https://riel-fas.me) · [CV](https://riel-fas.me/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/riad-el-fassi-1a9302245/) · [riadelfassi17@gmail.com](mailto:riadelfassi17@gmail.com)
+[Portfolio](https://riel-fas.me) · [LinkedIn](https://www.linkedin.com/in/riad-el-fassi-1a9302245/) · [riadelfassi17@gmail.com](mailto:riadelfassi17@gmail.com)
 
 ### Projects
 
